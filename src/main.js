@@ -1,5 +1,7 @@
 import './style.css'
 import heroImage from './assets/hero.jpg'
+import ethicalHackerCertificate from './assets/certificates/ethical-hacker.pdf'
+import linuxUnhatchedCertificate from './assets/certificates/linux-unhatched.pdf'
 
 document.querySelector('#app').innerHTML = `
 <header class="nav">
@@ -9,6 +11,7 @@ document.querySelector('#app').innerHTML = `
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
     <a href="#contact" class="nav-cta">Contact</a>
   </nav>
   <div class="nav-actions">
@@ -29,6 +32,7 @@ document.querySelector('#app').innerHTML = `
       <p class="hero-sub">An entry-level developer who contributes to real projects while focusing on learning, practicing, and building confidence under mentorship..</p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#certifications" class="btn btn-ghost">View Certifications</a>
         <a href="#contact" class="btn btn-ghost">Get in Touch</a>
       </div>
     </div>
@@ -54,8 +58,8 @@ document.querySelector('#app').innerHTML = `
       <div class="about-content">
         <p class="about-text">I am an IT inspired individual, passionate and eager to learn more about development of software and advancement of technology. I am currently doing Bachelors degree in Information and Communication Technology (2nd year) at DUT. I believe in hardworking, persistent and ethical success. My focus is clean code, fast performance, and delightful user experiences</p>
         <div class="about-stats">
-          <div class="stat"><span class="stat-num">1+</span><span class="stat-label">Years coding</span></div>
-          <div class="stat"><span class="stat-num">2</span><span class="stat-label">Projects built</span></div>
+          <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years coding</span></div>
+          <div class="stat"><span class="stat-num">5</span><span class="stat-label">Projects built</span></div>
           <div class="stat"><span class="stat-num">5</span><span class="stat-label">Open-source PRs</span></div>
         </div>
       </div>
@@ -140,9 +144,48 @@ document.querySelector('#app').innerHTML = `
     </div>
   </section>
 
-  <section id="contact" class="section contact-section">
+  <section id="certifications" class="section">
     <div class="section-head">
       <span class="section-num">05</span>
+      <h2>Certifications</h2>
+    </div>
+    <div class="certifications-grid">
+      <article class="certificate-card">
+        <div class="certificate-top">
+          <span class="certificate-icon" aria-hidden="true">EH</span>
+          <span class="certificate-provider">Cisco Networking Academy</span>
+        </div>
+        <div class="certificate-body">
+          <h3>Ethical Hacker</h3>
+          <p>Completed through Durban University of Technology.</p>
+          <div class="certificate-meta">
+            <span>11 Sep 2026</span>
+            <span>Cert ID: 9091f186-a15c-4f76-9141-a5aa8ea7b50e</span>
+          </div>
+          <a href="${ethicalHackerCertificate}" target="_blank" rel="noopener noreferrer" class="link-arrow">View certificate →</a>
+        </div>
+      </article>
+      <article class="certificate-card">
+        <div class="certificate-top certificate-top-linux">
+          <span class="certificate-icon" aria-hidden="true">LX</span>
+          <span class="certificate-provider">Cisco Networking Academy</span>
+        </div>
+        <div class="certificate-body">
+          <h3>Linux Unhatched</h3>
+          <p>Completed through Durban University of Technology.</p>
+          <div class="certificate-meta">
+            <span>13 Sep 2026</span>
+            <span>Cert ID: 61871bdd-3547-4e28-bd4c-36eac9da67ba</span>
+          </div>
+          <a href="${linuxUnhatchedCertificate}" target="_blank" rel="noopener noreferrer" class="link-arrow">View certificate →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact-section">
+    <div class="section-head">
+      <span class="section-num">06</span>
       <h2>Let's Connect</h2>
     </div>
     <p class="contact-lead">I'm actively looking for internship opportunities and happy to chat about projects, collaborations, or just tech in general.</p>
