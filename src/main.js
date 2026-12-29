@@ -1,5 +1,6 @@
 import './style.css'
 import heroImage from './assets/hero.jpg'
+import resume from './assets/Sanele_Buthelezi_Resume.pdf'
 import ethicalHackerCertificate from './assets/certificates/ethical-hacker.pdf'
 import linuxUnhatchedCertificate from './assets/certificates/linux-unhatched.pdf'
 
@@ -32,6 +33,7 @@ document.querySelector('#app').innerHTML = `
       <p class="hero-sub">An entry-level developer who contributes to real projects while focusing on learning, practicing, and building confidence under mentorship..</p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="${resume}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">View My CV</a>
         <a href="#certifications" class="btn btn-ghost">View Certifications</a>
         <a href="#contact" class="btn btn-ghost">Get in Touch</a>
       </div>
